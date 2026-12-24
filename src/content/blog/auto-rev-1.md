@@ -2,8 +2,8 @@
 title: 'Auto Rev 1'
 date: 2026-11-24
 description: 'A CyLab medium (easy-CTF-level) reversing challenge: rebuild the ELF from a hex dump, locate the hardcoded secret by its opcode signature, and script every round with pwntools.'
-category: reversing
-tags: ['reversing', 'cylab', 'ghidra', 'pwntools', 'elf', 'python']
+category: ctf
+tags: ['ctf', 'reversing', 'cylab', 'ghidra', 'pwntools', 'elf', 'python']
 cover: '../../assets/blog/auto-rev-1/ghidra.png'
 coverAlt: 'Ghidra view of the binary showing the hardcoded secret'
 draft: false
