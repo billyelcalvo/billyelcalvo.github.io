@@ -2,8 +2,8 @@
 title: 'Secure Password Database'
 date: 2026-11-21
 description: 'A CyLab intermediate reversing challenge: abusing a trusted length to over-read the obfuscated bytes, then reversing make_secret''s DJB2-style hash to recover the flag.'
-category: reversing
-tags: ['reversing', 'ghidra', 'cylab', 'gdb', 'elf', 'python']
+category: ctf
+tags: ['ctf', 'reversing', 'ghidra', 'cylab', 'gdb', 'elf', 'python']
 cover: '../../assets/blog/secure-password-database/hash-operation.png'
 coverAlt: 'Ghidra pseudocode of the make_secret hashing routine'
 draft: false
